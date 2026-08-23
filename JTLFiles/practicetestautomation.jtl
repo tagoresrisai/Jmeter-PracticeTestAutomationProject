@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testResults version="1.2">
+<httpSample t="4240" it="0" lt="3224" ct="1677" ts="1787311530745" s="true" lb="PTA-Practice" rc="200" rm="OK" tn="PracticeTestAutomation 1-1" dt="text" by="124526" sby="137" ng="1" na="1">
+  <java.net.URL>https://practicetestautomation.com/practice/</java.net.URL>
+</httpSample>
+<httpSample t="2648" it="0" lt="1084" ct="0" ts="1787311535030" s="true" lb="PTA-Courses" rc="200" rm="OK" tn="PracticeTestAutomation 1-1" dt="text" by="160411" sby="136" ng="1" na="1">
+  <java.net.URL>https://practicetestautomation.com/courses/</java.net.URL>
+</httpSample>
+<httpSample t="1729" it="0" lt="1211" ct="0" ts="1787311537679" s="true" lb="PTA-Blog" rc="200" rm="OK" tn="PracticeTestAutomation 1-1" dt="text" by="167495" sby="133" ng="1" na="1">
+  <java.net.URL>https://practicetestautomation.com/blog/</java.net.URL>
+</httpSample>
+<httpSample t="1316" it="0" lt="702" ct="0" ts="1787311539410" s="true" lb="PTA-Contact" rc="200" rm="OK" tn="PracticeTestAutomation 1-1" dt="text" by="140107" sby="136" ng="1" na="1">
+  <java.net.URL>https://practicetestautomation.com/contact/</java.net.URL>
+</httpSample>
+<httpSample t="1214" it="0" lt="575" ct="0" ts="1787311540727" s="true" lb="PTA-TestLogin" rc="200" rm="OK" tn="PracticeTestAutomation 1-1" dt="text" by="122737" sby="148" ng="1" na="1">
+  <java.net.URL>https://practicetestautomation.com/practice-test-login/</java.net.URL>
+</httpSample>
+<httpSample t="1240" it="0" lt="721" ct="0" ts="1787311541942" s="true" lb="PTA-TestExceptions" rc="200" rm="OK" tn="PracticeTestAutomation 1-1" dt="text" by="129858" sby="153" ng="1" na="1">
+  <java.net.URL>https://practicetestautomation.com/practice-test-exceptions/</java.net.URL>
+</httpSample>
+<httpSample t="1075" it="0" lt="589" ct="0" ts="1787311543184" s="true" lb="PTA-TestTable" rc="200" rm="OK" tn="PracticeTestAutomation 1-1" dt="text" by="139404" sby="148" ng="1" na="1">
+  <java.net.URL>https://practicetestautomation.com/practice-test-table/</java.net.URL>
+</httpSample>
+
+</testResults>

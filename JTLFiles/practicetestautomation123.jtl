@@ -1,0 +1,8 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1787302918078,1084,PTA-Practice,200,OK,PracticeTestAutomation 1-1,text,true,,124530,137,1,1,https://practicetestautomation.com/practice/,986,0,617
+1787302919166,989,PTA-Courses,200,OK,PracticeTestAutomation 1-1,text,true,,160409,136,1,1,https://practicetestautomation.com/courses/,828,0,0
+1787302920164,1062,PTA-Blog,200,OK,PracticeTestAutomation 1-1,text,true,,167091,133,1,1,https://practicetestautomation.com/blog/,1017,0,0
+1787302921227,500,PTA-Contact,200,OK,PracticeTestAutomation 1-1,text,true,,140166,136,1,1,https://practicetestautomation.com/contact/,466,0,0
+1787302921727,409,PTA-TestLogin,200,OK,PracticeTestAutomation 1-1,text,true,,122722,148,1,1,https://practicetestautomation.com/practice-test-login/,383,0,0
+1787302922136,385,PTA-TestExceptions,200,OK,PracticeTestAutomation 1-1,text,true,,129852,153,1,1,https://practicetestautomation.com/practice-test-exceptions/,306,0,0
+1787302922522,338,PTA-TestTable,200,OK,PracticeTestAutomation 1-1,text,true,,139405,148,1,1,https://practicetestautomation.com/practice-test-table/,301,0,0
